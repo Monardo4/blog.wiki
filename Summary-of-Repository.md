@@ -1,0 +1,1 @@
+This repository is eventually destined to become my main website, so that I can move off of my google site, and on to something a bit more custom.  The basic style is intended to be a bit early internet, and kind of simplistic, with mostly text functioning as the main graphic element.  If you have any ideas, please enter them in the _Issues_ Tab!
